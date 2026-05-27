@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adrian Lumba | Responsive Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <h1 class="logo">Adrian Lumba</h1>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle__icon" aria-hidden="true"></span>
+        <span class="sr-only">Menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" data-collapsed="true">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero container" id="about">
+      <img src="../images/profile.jpg" alt="Portrait of Adrian Lumba, a 22-year-old working student." class="hero-image" />
+      <div class="hero-text">
+        <p class="eyebrow">Working Student • National Teachers College</p>
+        <h2>Hello, I’m Adrian.</h2>
+        <p>
+          I’m 22 years old and currently studying while working. I enjoy learning,
+          creating, and improving my web development skills through practical projects.
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="#projects">View Projects</a>
+          <a class="btn btn--ghost" href="#contact">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="container" id="skills">
+      <div class="section-heading">
+        <h3>Skills & Interests</h3>
+        <p class="muted">A quick snapshot of what I’m learning and what I enjoy.</p>
+      </div>
+      <div class="hobby-grid" role="list">
+        <article class="card">
+          <h4>Physical</h4>
+          <ul>
+            <li>Running</li>
+            <li>Walking</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h4>Creative</h4>
+          <ul>
+            <li>Painting</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h4>Intellectual</h4>
+          <ul>
+            <li>Learning a new language</li>
+            <li>HTML & CSS fundamentals</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h4>Entertainment</h4>
+          <ul>
+            <li>Reading manga</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="container" id="projects">
+      <div class="section-heading">
+        <h3>Sample Projects</h3>
+        <p class="muted">Small projects that practice layout, responsiveness, and UI structure.</p>
+      </div>
+      <div class="project-grid">
+        <article class="card">
+          <h4>Student Profile Website</h4>
+          <p>Built with semantic HTML, clean CSS, and mobile-first structure.</p>
+          <p class="tag-row">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+          </p>
+        </article>
+        <article class="card">
+          <h4>Contact Form UI</h4>
+          <p>Designed a readable and accessible form layout with focus states.</p>
+          <p class="tag-row">
+            <span class="tag">Forms</span>
+            <span class="tag">A11y</span>
+          </p>
+        </article>
+        <article class="card">
+          <h4>Responsive Layout Practice</h4>
+          <p>Used Flexbox, Grid, and media queries to adapt across screen sizes.</p>
+          <p class="tag-row">
+            <span class="tag">Flexbox</span>
+            <span class="tag">Grid</span>
+            <span class="tag">Media queries</span>
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="container" id="contact">
+      <div class="section-heading">
+        <h3>Contact</h3>
+        <p class="muted">Have a question or want to collaborate? Send a message.</p>
+      </div>
+      <form class="contact-form" action="#" method="post">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Adrian Lumba. Responsive Portfolio Lab.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
